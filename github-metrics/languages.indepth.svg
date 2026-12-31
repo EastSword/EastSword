@@ -16,14 +16,14 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 17.6mb of code in 727 edited files across 121 commits</small>
+                <small>estimation from 17.8mb of code in 803 edited files across 129 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="452.23065518088094" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="452.23065518088094" y="0" width="7.769344819119037" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="442.2841902856416" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="442.2841902856416" y="0" width="17.71580971435834" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -35,8 +35,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>84.2k lines</div>
-                                <div>2.73 MB</div>
+                                <div>86.8k lines</div>
+                                <div>2.81 MB</div>
                             </small>
                         </div>
                     </section>
@@ -49,8 +49,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>1.67k lines</div>
-                                <div>46.9 kB</div>
+                                <div>4.15k lines</div>
+                                <div>112 kB</div>
                             </small>
                         </div>
                     </section>
